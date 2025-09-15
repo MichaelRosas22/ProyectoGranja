@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pantalla de Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #e8f5e9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-container {
+      background: white;
+      border: 1px solid #a5d6a7;
+      border-radius: 8px;
+      padding: 2em;
+      width: 320px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .login-container h2 {
+      margin: 0 0 1em;
+      color: #2e7d32;
+      text-align: center;
+    }
+    .button-google {
+      background-color: #4285F4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 0.5em;
+      font-size: 0.95em;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      margin-bottom: 1em;
+    }
+    .button-google span {
+      display: inline-block;
+      background: white;
+      color: #4285F4;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      line-height: 20px;
+      text-align: center;
+      font-weight: bold;
+      margin-right: 0.5em;
+    }
+    .form-group {
+      margin-bottom: 1em;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 0.3em;
+      font-size: 0.9em;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 0.5em;
+      border: 1px solid #a5d6a7;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .submit-btn {
+      background-color: #43a047;
+      color: white;
+      border: none;
+      padding: 0.6em;
+      border-radius: 4px;
+      width: 100%;
+      font-size: 0.95em;
+      cursor: pointer;
+      margin-top: 0.5em;
+    }
+    .toggle-link {
+      background: none;
+      border: none;
+      color: #388e3c;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 0.9em;
+      display: block;
+      margin: 1em auto 0;
+    }
+    .register-form {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h2 id="form-title">Iniciar sesión</h2>
+
+    <!-- Opción Google -->
+    <button class="button-google" onclick="loginWithGoogle()">
+      <span>G</span> Iniciar con Google
+    </button>
+
+    <!-- Formulario de login -->
+    <form id="login-form">
+      <div class="form-group">
+        <label for="login-email">Correo electrónico</label>
+        <input id="login-email" type="email" placeholder="tú@ejemplo.com" required>
+      </div>
+      <div class="form-group">
+        <label for="login-password">Contraseña</label>
+        <input id="login-password" type="password" placeholder="••••••••" required>
+      </div>
+      <button type="submit" class="submit-btn">Entrar</button>
+    </form>
+
+    <!-- Formulario de registro -->
+    <form id="register-form" class="register-form">
+      <div class="form-group">
+        <label for="reg-name">Nombre completo</label>
+        <input id="reg-name" type="text" placeholder="Tu nombre" required>
+      </div>
+      <div class="form-group">
+        <label for="reg-email">Correo electrónico</label>
+        <input id="reg-email" type="email" placeholder="tú@ejemplo.com" required>
+      </div>
+      <div class="form-group">
+        <label for="reg-password">Contraseña</label>
+        <input id="reg-password" type="password" placeholder="••••••••" required>
+      </div>
+      <div class="form-group">
+        <label for="reg-confirm">Confirmar contraseña</label>
+        <input id="reg-confirm" type="password" placeholder="••••••••" required>
+      </div>
+      <button type="submit" class="submit-btn">Registrar</button>
+    </form>
+
+    <!-- Link para cambiar de formulario -->
+    <button class="toggle-link" onclick="toggleForms()">¿No tienes cuenta? Regístrate</button>
+  </div>
+
+  <script>
+    const loginForm = document.getElementById('login-form');
+    const registerForm = document.getElementById('register-form');
+    const formTitle = document.getElementById('form-title');
+    const toggleLink = document.querySelector('.toggle-link');
+
+    function toggleForms() {
+      if (loginForm.style.display !== 'none') {
+        loginForm.style.display = 'none';
+        registerForm.style.display = 'block';
+        formTitle.textContent = 'Regístrate';
+        toggleLink.textContent = '¿Ya tienes cuenta? Inicia sesión';
+      } else {
+        loginForm.style.display = 'block';
+        registerForm.style.display = 'none';
+        formTitle.textContent = 'Iniciar sesión';
+        toggleLink.textContent = '¿No tienes cuenta? Regístrate';
+      }
+    }
+
+    function loginWithGoogle() {
+      // Aquí pondrías tu lógica de OAuth con Google
+      alert('Redirigiendo a Google para autenticar…');
+    }
+
+    // Prevenir envío real para demo
+    loginForm.addEventListener('submit', e => e.preventDefault());
+    registerForm.addEventListener('submit', e => e.preventDefault());
+  </script>
+
+</body>
+</html>

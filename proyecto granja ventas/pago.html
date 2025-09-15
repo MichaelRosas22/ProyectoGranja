@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pago de Pedido</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f8e9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 1em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.2em;
+    }
+
+    .btn-regresar {
+      background-color: #66bb6a;
+      color: white;
+      text-decoration: none;
+      padding: 0.5em 1em;
+      border-radius: 4px;
+      font-size: 0.9em;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-regresar:hover {
+      background-color: #4caf50;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 2em auto;
+      background: white;
+      padding: 2em;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-top: 0;
+    }
+
+    .payment-options {
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+      margin: 1.5em 0;
+    }
+
+    .option {
+      border: 1px solid #a5d6a7;
+      border-radius: 6px;
+      padding: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .option:hover {
+      background-color: #e0f2f1;
+    }
+
+    .option input {
+      margin-right: 0.5em;
+    }
+
+    .confirm-btn {
+      background-color: #388e3c;
+      color: white;
+      border: none;
+      padding: 0.8em 1.2em;
+      border-radius: 4px;
+      font-size: 1em;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 1em;
+    }
+
+    .confirm-btn:hover {
+      background-color: #2e7d32;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 1em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Selecciona tu método de pago</h1>
+    <a href="perfil_granjero.html" class="btn-regresar">Regresar</a>
+  </header>
+
+  <div class="container">
+    <h2>Opciones disponibles</h2>
+
+    <form id="payment-form">
+      <div class="payment-options">
+        <label class="option">
+          <input type="radio" name="payment" value="daviplata" required />
+          Daviplata (transferencia móvil)
+        </label>
+
+        <label class="option">
+          <input type="radio" name="payment" value="nequi" />
+          Nequi (transferencia móvil)
+        </label>
+
+        <label class="option">
+          <input type="radio" name="payment" value="pse" />
+          PSE (cuenta bancaria)
+        </label>
+
+        <label class="option">
+          <input type="radio" name="payment" value="efectivo" />
+          Efectivo o tarjeta a contraentrega
+        </label>
+      </div>
+
+      <button type="submit" class="confirm-btn">Confirmar pago</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Las granjas en la palma de tu mano</p>
+  </footer>
+
+  <script>
+    document.getElementById('payment-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const selected = document.querySelector('input[name="payment"]:checked');
+      if (selected) {
+        alert(`Has seleccionado el método de pago: ${selected.value.toUpperCase()}`);
+        // Aquí puedes redirigir o iniciar el flujo de pago real
+      }
+    });
+  </script>
+
+</body>
+</html>

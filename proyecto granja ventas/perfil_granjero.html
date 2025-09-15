@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil del Granjero</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f1f8e9;
+      color: #333;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 1em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+
+    .btn-top {
+      background-color: #43a047;
+      color: white;
+      text-decoration: none;
+      padding: 0.5em 1em;
+      border-radius: 4px;
+      font-size: 0.9em;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-top:hover {
+      background-color: #388e3c;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 2em auto;
+      padding: 1em;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-top: 0;
+    }
+
+    .info p {
+      margin: 0.5em 0;
+      font-size: 1em;
+    }
+
+    .owner {
+      display: flex;
+      align-items: center;
+      gap: 1em;
+      margin: 1em 0;
+    }
+
+    .owner img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #a5d6a7;
+    }
+
+    .map {
+      width: 100%;
+      height: 400px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-top: 1em;
+    }
+
+    .buttons {
+      margin-top: 2em;
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background-color: #388e3c;
+      color: white;
+      padding: 0.6em 1.2em;
+      border: none;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #2e7d32;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 1em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Perfil del Granjero</h1>
+    <a class="btn-top" href="index.html">Regresar al menú principal</a>
+  </header>
+
+  <div class="container">
+    <h2>Granja El Valle</h2>
+
+    <div class="owner">
+      <img src="https://via.placeholder.com/100x100.png?text=Dueño" alt="Foto del dueño">
+      <div>
+        <p><strong>Responsable:</strong> Juan Carlos Ramírez</p>
+        <p><strong>Rol:</strong> Propietario y agricultor principal</p>
+      </div>
+    </div>
+
+    <div class="info">
+      <p><strong>Ubicación:</strong> Sector Rural, Cundinamarca</p>
+      <p><strong>Descripción:</strong> Granja familiar dedicada al cultivo de maíz, papa y yuca. Comprometida con prácticas sostenibles y productos frescos.</p>
+      <p>📧 <strong>Correo:</strong> elvalle@granja.com</p>
+      <p>📱 <strong>WhatsApp:</strong> +57 300 1234567</p>
+      <p>📞 <strong>Teléfono:</strong> +57 1 2345678</p>
+    </div>
+
+    <div class="map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.987654321!2d-74.123456!3d4.678901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99abcdef123%3A0x123456789abcdef!2sSector%20Rural%2C%20Cundinamarca!5e0!3m2!1ses!2sco!4v1690000000000"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <div class="buttons">
+      <a class="btn" href="pago.html">Realizar pago</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Las granjas en la palma de tu mano</p>
+  </footer>
+
+</body>
+</html>

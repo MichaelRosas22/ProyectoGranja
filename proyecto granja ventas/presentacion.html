@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AgroApp - Conectando el campo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f1f8e9;
+      color: #333;
+    }
+    header {
+      background-color: #558b2f;
+      color: white;
+      padding: 1.5em;
+      text-align: center;
+    }
+    section {
+      padding: 2em 1em;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #33691e;
+      margin-bottom: 0.5em;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    ul {
+      padding-left: 1.2em;
+      margin-top: 1em;
+    }
+    .login-btn {
+      display: inline-block;
+      background-color: #388e3c;
+      color: white;
+      text-decoration: none;
+      padding: 0.6em 1.2em;
+      border-radius: 4px;
+      font-size: 1em;
+      margin-top: 1em;
+      transition: background-color 0.3s ease;
+    }
+    .login-btn:hover {
+      background-color: #2e7d32;
+    }
+    .info-box {
+      background: #ffffff;
+      padding: 2em;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin: 2em auto;
+      max-width: 900px;
+    }
+    .creators {
+      background: #e8f5e9;
+      text-align: center;
+      padding: 2em 1em;
+    }
+    .creator-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2em;
+      margin-top: 1em;
+    }
+    .creator-card {
+      max-width: 300px;
+      text-align: center;
+    }
+    .creator-card h4 {
+      margin-top: 0.5em;
+      color: #2e7d32;
+    }
+    .creator-card p {
+      font-size: 1em;
+      margin-top: 0.5em;
+    }
+    footer {
+      background-color: #33691e;
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AgroApp: Las granjas en la palma de tu mano</h1>
+  </header>
+
+  <section>
+    <h2>¿Qué es AgroApp?</h2>
+    <p>AgroApp es tu puerta de entrada al mundo agrícola colombiano. Descubre granjas, conoce sus productos y comunícate directamente con los productores. Desde frutas tropicales hasta cultivos andinos, el campo colombiano está más cerca que nunca.</p>
+  </section>
+
+  <div class="info-box">
+    <h2>¿Cómo me puedo vincular a AgroApp?</h2>
+    <p>Si eres productor, comerciante o simplemente quieres formar parte de AgroApp, puedes vincularte de las siguientes formas:</p>
+    <ul>
+      <li><strong>Registro:</strong> Crea tu cuenta en la plataforma a través del botón "Iniciar sesión" y completa tu perfil.</li>
+      <li><strong>Publica tu granja:</strong> Agrega información sobre tu ubicación, productos y medios de contacto.</li>
+      <li><strong>Conecta:</strong> Recibe mensajes, solicitudes y pagos directamente desde la app.</li>
+    </ul>
+    <a class="login-btn" href="login.html">Iniciar sesión</a>
+
+    <hr style="margin: 2em 0; border: none; border-top: 1px solid #ccc;">
+
+    <h2>Preguntas frecuentes</h2>
+    <p><strong>¿AgroApp tiene algún costo?</strong><br>
+    No, el uso básico de AgroApp es gratuito. Algunas funciones avanzadas pueden requerir suscripción o comisión por transacción.</p>
+
+    <p><strong>¿Puedo contactar directamente a los productores?</strong><br>
+    Sí. Cada perfil de granja incluye botones de contacto directo por WhatsApp, correo o teléfono.</p>
+
+    <p><strong>¿Qué tipo de productos puedo encontrar?</strong><br>
+    Desde frutas, verduras y tubérculos hasta pescado, café y hierbas aromáticas. El catálogo se actualiza constantemente.</p>
+
+    <p><strong>¿Cómo se garantiza la veracidad de la información?</strong><br>
+    Los perfiles son verificados por el equipo de AgroApp y se actualizan según reportes y solicitudes de los usuarios.</p>
+  </div>
+
+  <section class="creators">
+    <h2>Creadores del proyecto</h2>
+    <div class="creator-container">
+      <div class="creator-card">
+        <h4>Sebastian Niño</h4>
+        <p>Administrador del proyecto. Encargado de la visión estratégica, coordinación de contenidos y relaciones con productores agrícolas.</p>
+      </div>
+      <div class="creator-card">
+        <h4>Michael García</h4>
+        <p>Desarrollador principal. Responsable del diseño, programación e integración de funcionalidades como mapas, pagos y contacto directo.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contacto: contacto@agroapp.com | WhatsApp: +57 300 1234567</p>
+  </footer>
+
+</body>
+</html>
